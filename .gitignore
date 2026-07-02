@@ -1,0 +1,36 @@
+
+# Xcode - User-specific files
+xcuserdata/
+*.xcuserstate
+
+# Build generated
+build/
+Build/
+DerivedData/
+
+# Archives
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# Other
+*.moved-aside
+*.xccheckout
+*.xcscmblueprint
+
+# CocoaPods
+Pods/
+
+# Carthage
+Carthage/Build/
+
+# Swift Package Manager
+.build/
+Packages/
+Package.pins
+Package.resolved
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
